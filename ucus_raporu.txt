@@ -1,3 +1,5 @@
-Uçuş Kodu: THY444K
+Uçuş Kodu: PGT739X
 Model: Boeing 727-100
-Son Durum: İNDİ 🛬
+Hava Durumu: Açık (Clear)
+Hesaplanan Rötar Riski: %15
+Son Durum: HAVADA 🛫
